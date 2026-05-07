@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "624359896325",
+    "project_id": "bus-seat-reservation-d34ea",
+    "storage_bucket": "bus-seat-reservation-d34ea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:624359896325:android:d83abc5e3f2c6b2f04736c",
+        "android_client_info": {
+          "package_name": "com.example.busseatreservationmanagementapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClr2EtkCfftjgdNezofBYjChBJ-7TBCbA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
